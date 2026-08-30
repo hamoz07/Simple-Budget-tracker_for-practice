@@ -1,5 +1,5 @@
 import { memo } from "react";
-import Button from "./Button";
+import Button from "./Button.jsx";
 
 const CATEGORY_COLORS = {
   All: "text-black-200 bg-gray-400",

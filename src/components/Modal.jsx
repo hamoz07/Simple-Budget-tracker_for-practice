@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from "react";
-import Button from "./Button";
+import Button from "./Button.jsx";
 
 const Modal = ({ isForClose, title, btn1, btn2, open, setClose, neededFn }) => {
   const [animateClass, setAnimateClass] = useState("");
